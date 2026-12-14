@@ -1,0 +1,67 @@
+.Header .nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.Header .brand-link {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.Header .brand-prefix {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.Header .brand-name {
+  color: var(--text-light);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.Header .menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+.Header .custom-dropdown-menu {
+  display: flex;
+}
+
+.Header .nav a:hover {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .Header .brand-name {
+    font-size: 1.1rem;
+  }
+
+  .Header .custom-dropdown-menu {
+    display: none;
+  }
+
+  .Header .menu-icon {
+    display: block;
+  }
+
+  .Header .menu-icon-container {
+    position: relative;
+  }
+
+  .Header .display-mobile-menu {
+    display: block;
+    width: 100%;
+
+    position: fixed;
+    top: 68px;
+    left: 0;
+
+    background-color: var(--bg-dark);
+  }
+}

@@ -1,0 +1,27 @@
+.ProductDetails {
+  text-align: left;
+}
+
+.ProductDetails img {
+  width: 100%;
+  height: auto;
+}
+
+.ProductDetails a {
+  color: var(--text-secondary);
+}
+
+.ProductDetails a:hover {
+  color: var(--text-secondary);
+  text-decoration: underline;
+}
+
+.ProductDetails h2,
+.ProductDetails h3 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.ProductDetails figcaption {
+  font-size: 0.875rem;
+}
