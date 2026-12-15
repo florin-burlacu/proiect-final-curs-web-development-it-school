@@ -40,7 +40,12 @@ const router = createBrowserRouter([
   },
 ]);
 function App() {
-  // Initializam reducerul pentru produsele favorite.
+  // Folosim useReducer pentru a gestiona starea produselor favorite.
+  // favoritesReducer - – funcția care stabilește cum se modifică starea.
+  // initialState - starea inițială a produselor favorite.
+  // favoritesState - starea curentă a produselor favorite.
+  // favoritesDispatch - funcția folosită pentru a modifica starea produselor favorite.
+  
   const [favoritesState, favoritesDispatch] = useReducer(
     favoritesReducer,
     initialState
